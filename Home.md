@@ -1,0 +1,1 @@
+IOD-DOS is a x86 real mode DOS (Disk Operating System). IOD-DOS is currently in early stages of development, so is not a true DOS right now (as more work is required to develop the kernel further).
